@@ -13,6 +13,8 @@ Bhasin M, Raghava GPS (2004).
 *Nucleic Acids Research*, 32 (Web Server issue), W383-W389.
 [https://doi.org/10.1093/nar/gkh416](https://doi.org/10.1093/nar/gkh416)
 
+Zenodo:-(https://doi.org/10.5281/zenodo.20079921)
+
 ---
 
 ## About the Platform
